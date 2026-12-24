@@ -23,6 +23,6 @@ export default function Footer() {
         </div>
       </div>
     </div>
-    <div className="border-t border-white/10"><div className="container-page flex flex-col justify-between gap-3 py-5 text-xs text-white/40 sm:flex-row"><span>© {new Date().getFullYear()} MOVE. Tous droits réservés.</span><span>Bougez devient facile.</span></div></div>
+    <div className="border-t border-white/10"><div className="container-page flex flex-col justify-between gap-3 py-5 text-xs text-white/40 sm:flex-row"><span>© {new Date().getFullYear()} MOVE. By OKOO MONSTER ENTREPRISE .</span><span>Bougez devient facile ! </span></div></div>
   </footer>
 }
