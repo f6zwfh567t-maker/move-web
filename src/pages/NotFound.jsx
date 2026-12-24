@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom'
+export default function NotFound(){return <section className="container-page py-32 text-center"><p className="text-sm font-bold text-yellow-700">ERREUR 404</p><h1 className="mt-4 text-4xl font-extrabold">Cette page n’existe pas.</h1><Link to="/" className="btn-primary mt-8">Retour à l’accueil</Link></section>}
